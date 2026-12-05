@@ -9,6 +9,7 @@ const dbConnection = async() => {
     catch(error){
         console.error(`error conectandose con Mongodb: ${error.message}`)
     }
+    
 }
 
 module.exports=dbConnection
